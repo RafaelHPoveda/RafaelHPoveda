@@ -19,6 +19,18 @@ Backend de logística para administrar sucursales y registrar envíos internacio
 Servicios de banca digital: clientes, cuentas, depósitos, retiros e historial de transacciones, con pruebas unitarias.<br>
 `C#` `.NET 10` `Clean Architecture` `Entity Framework Core` `xUnit`
 
+### [API de alquiler de vehículos](https://github.com/RafaelHPoveda/CleanArchitecture_DDD_P02)
+Búsqueda de vehículos disponibles y reservas, con inicio de sesión por JWT. Se ejecuta con Docker.<br>
+`C#` `.NET 8` `Clean Architecture` `DDD` `CQRS` `PostgreSQL` `Docker`
+
+### [Sistema de Inventario](https://github.com/RafaelHPoveda/SI_ASP.net-Core)
+Aplicación web para administrar bodegas, categorías, marcas y productos con imágenes.<br>
+`C#` `ASP.NET Core MVC` `Razor` `Entity Framework Core` `SQL Server` `Bootstrap`
+
+### [API de películas](https://github.com/RafaelHPoveda/MinimalAPIPeliculas)
+Catálogo de películas, actores y géneros con REST y GraphQL, permisos de administración y caché.<br>
+`C#` `ASP.NET Core Minimal APIs` `GraphQL` `JWT` `Redis` `SQL Server`
+
 ## 💻 Tecnologías
 
 **Lenguajes**
