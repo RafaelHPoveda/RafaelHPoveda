@@ -9,11 +9,15 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/RPoveda25)
 
-## 🚀 Proyecto destacado
+## 🚀 Proyectos destacados
 
 ### [GoCargo Demo 2.0](https://github.com/RafaelHPoveda/GoCargo_Demo-2.0)
 Backend de logística para administrar sucursales y registrar envíos internacionales. Valida peso, capacidad y destino, y consulta un catálogo GraphQL de países.<br>
 `Python` `Django REST Framework` `Arquitectura hexagonal` `OpenAPI`
+
+### [DigitalBank API](https://github.com/RafaelHPoveda/DigitalBank-Api)
+Servicios de banca digital: clientes, cuentas, depósitos, retiros e historial de transacciones, con pruebas unitarias.<br>
+`C#` `.NET 10` `Clean Architecture` `Entity Framework Core` `xUnit`
 
 ## 💻 Tecnologías
 
